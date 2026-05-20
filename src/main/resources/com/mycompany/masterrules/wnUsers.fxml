@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="880.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.masterrules.Controller.WnUsersController">
+   <children>
+      <AnchorPane prefHeight="600.0" prefWidth="880.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <TabPane layoutX="2.0" prefHeight="600.0" prefWidth="882.0" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="2.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <tabs>
+                  <Tab fx:id="tabCreateUserAccount" text="Crear Usuario">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <AnchorPane layoutX="38.0" layoutY="14.0" prefHeight="542.0" prefWidth="880.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                 <children>
+                                    <AnchorPane fx:id="scrCreateUserAccount" layoutX="3.0" layoutY="8.0" prefHeight="559.0" prefWidth="867.0" stylesheets="@viewTemplate.css" AnchorPane.bottomAnchor="4.0" AnchorPane.leftAnchor="3.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="8.0">
+                                       <styleClass>
+                                          <String fx:value="radius" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="white-bg" />
+                                       </styleClass>
+                                       <children>
+                                          <VBox layoutX="281.0" layoutY="64.0" spacing="5.0" AnchorPane.bottomAnchor="416.0" AnchorPane.rightAnchor="84.0" AnchorPane.topAnchor="64.0">
+                                             <children>
+                                                <Group>
+                                                   <children>
+                                                      <TextField fx:id="txtFieldCreateUserCompleteName" layoutX="163.0" onKeyTyped="#eventKey" prefHeight="25.0" prefWidth="333.0" />
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="137.0" text="Nombre completo">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </Group>
+                                                <Group>
+                                                   <children>
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="121.0" text="Contraseña:">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <PasswordField fx:id="pswdFieldCreateUserAccount" layoutX="162.0" promptText="*****************************" />
+                                                   </children>
+                                                </Group>
+                                                <Group>
+                                                   <children>
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="163.0" text="Confirmar Contraseña:">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <PasswordField fx:id="pswdFieldConfirmCreateUserAccount" layoutX="163.0" promptText="******************************" />
+                                                   </children>
+                                                </Group>
+                                             </children>
+                                          </VBox>
+                                          <Label layoutX="287.0" layoutY="184.0" prefHeight="21.0" prefWidth="157.0" text="Permisos" AnchorPane.rightAnchor="417.0" AnchorPane.topAnchor="184.0">
+                                             <font>
+                                                <Font name="System Bold" size="15.0" />
+                                             </font>
+                                          </Label>
+                                          <Button fx:id="btnCreateUserAccount" layoutX="486.0" layoutY="443.0" mnemonicParsing="false" onAction="#eventAction" prefHeight="41.0" prefWidth="156.0" styleClass="btn" stylesheets="@viewTemplate.css" text="Crear Usuario" AnchorPane.bottomAnchor="71.0" AnchorPane.rightAnchor="219.0" />
+                                          <TabPane layoutX="287.0" layoutY="212.0" prefHeight="224.0" prefWidth="543.0" stylesheets="@viewTemplate.css" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="119.0" AnchorPane.rightAnchor="31.0" AnchorPane.topAnchor="212.0">
+                                            <tabs>
+                                              <Tab fx:id="tabSalePerm" text="Ventas">
+                                                <content>
+                                                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkMakeSalePerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="77.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="122.0" text="Hacer Venta" AnchorPane.topAnchor="77.0">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                </content>
+                                              </Tab>
+                                              <Tab fx:id="tabProductsPerm" text="Productos">
+                                                <content>
+                                                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateProductPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="139.0" text="Crear Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditProductPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="140.0" text="Editar Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteProductPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="141.0" text="Borrar Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkCreateComboPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="236.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="131.0" text="Crear Combo" visible="false">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditComboPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="236.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="131.0" text="Editar Combo" visible="false">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteComboPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="236.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="131.0" text="Borrar Combo" visible="false">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children></AnchorPane>
+                                                </content>
+                                              </Tab>
+                                                <Tab fx:id="tabInventoryPerm" text="Inventario">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkEditStockPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="24.0" layoutY="20.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="147.0" text="Editar Existencia">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditStockMinMaxPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="24.0" layoutY="75.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Existencia máxima y mínima">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children></AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabCustomerPerm" text="Clientes">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateNewCustomerPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Crear Clientes">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditCustomerPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Cliente">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteCustomerPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Borrar Cliente">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditStoreCreditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="149.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Credito de Tienda">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children></AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabReportPerm" text="Reportes">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkReviewCashRegisterAduitReportPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="239.0" text="Consultar Reporte de Venta">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkCreateCashInReportPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="297.0" text="Crear Reporte de Ingreso de Efectivo">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkCreateCashOutReportPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="297.0" text="Crear Reporte de Salida de Efectivo">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children></AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabUserPerm" text="Usuarios">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateUserPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="23.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Crear Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditUserPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="68.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteUserPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="113.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Borrar Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children></AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                            </tabs>
+                                             <styleClass>
+                                                <String fx:value="shadow" />
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="radius" />
+                                             </styleClass>
+                                          </TabPane>
+                                          <Label layoutX="286.0" layoutY="156.0" prefHeight="21.0" prefWidth="137.0" text="Nombre de usuario:">
+                                             <font>
+                                                <Font size="15.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="txtFieldCreateUserName" layoutX="450.0" layoutY="154.0" onKeyTyped="#eventKey" prefHeight="26.0" prefWidth="146.0" />
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </content>
+                  </Tab>
+                  <Tab text="Editar Usuario">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <AnchorPane layoutX="38.0" layoutY="14.0" prefHeight="542.0" prefWidth="880.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                 <children>
+                                    <AnchorPane fx:id="scrEditUserAccount" layoutX="4.0" layoutY="8.0" prefHeight="555.0" prefWidth="866.0" stylesheets="@viewTemplate.css" AnchorPane.bottomAnchor="8.0" AnchorPane.leftAnchor="4.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="8.0">
+                                       <styleClass>
+                                          <String fx:value="radius" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="white-bg" />
+                                       </styleClass>
+                                       <children>
+                                          <Button layoutX="11.0" layoutY="13.0" mnemonicParsing="false" stylesheets="@viewTemplate.css" text="SOI" textFill="#fcfcfc">
+                                             <styleClass>
+                                                <String fx:value="logout" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </Button>
+                                          <VBox layoutX="281.0" layoutY="64.0" spacing="5.0" AnchorPane.bottomAnchor="416.0" AnchorPane.rightAnchor="84.0" AnchorPane.topAnchor="64.0">
+                                             <children>
+                                                <Group>
+                                                   <children>
+                                                      <TextField fx:id="txtEditUserCompleteName" layoutX="163.0" prefHeight="25.0" prefWidth="333.0" />
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="137.0" text="Nombre completo:">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                   </children>
+                                                </Group>
+                                                <Group>
+                                                   <children>
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="121.0" text="Contraseña:">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <PasswordField fx:id="pswdFieldEditUserAccount" layoutX="162.0" promptText="*****************************" />
+                                                   </children>
+                                                </Group>
+                                                <Group>
+                                                   <children>
+                                                      <Label layoutY="2.0" prefHeight="21.0" prefWidth="163.0" text="Confirmar Contraseña:">
+                                                         <font>
+                                                            <Font size="15.0" />
+                                                         </font>
+                                                      </Label>
+                                                      <PasswordField fx:id="pswdFieldEditUserPasswordConfirm" layoutX="163.0" promptText="******************************" />
+                                                   </children>
+                                                </Group>
+                                             </children>
+                                          </VBox>
+                                          <Label layoutX="287.0" layoutY="184.0" prefHeight="21.0" prefWidth="157.0" text="Permisos" AnchorPane.rightAnchor="417.0" AnchorPane.topAnchor="184.0">
+                                             <font>
+                                                <Font name="System Bold" size="15.0" />
+                                             </font>
+                                          </Label>
+                                          <Button fx:id="btnEditUser" layoutX="366.0" layoutY="447.0" mnemonicParsing="false" onAction="#eventAction" prefHeight="41.0" prefWidth="156.0" styleClass="btn" stylesheets="@viewTemplate.css" text="Editar Usuario" AnchorPane.bottomAnchor="66.60000000000002" AnchorPane.rightAnchor="343.6" />
+                                          <TabPane layoutX="287.0" layoutY="212.0" prefHeight="224.0" prefWidth="543.0" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="119.0" AnchorPane.rightAnchor="31.0" AnchorPane.topAnchor="212.0">
+                                             <tabs>
+                                                <Tab fx:id="tabSaleEditPerm" text="Ventas">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" styleClass="tab-background" stylesheets="@viewTemplate.css">
+                                                         <children>
+                                                            <CheckBox fx:id="chkMakeSaleEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="15.0" layoutY="75.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="122.0" text="Hacer Venta" AnchorPane.topAnchor="75.0">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabProductsEditPerm" text="Productos">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateProductEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="139.0" text="Crear Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditProductEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="140.0" text="Editar Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteProductEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="141.0" text="Borrar Producto">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabInventoryEditPerm" text="Inventario">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                                         <children>
+                                                            <CheckBox fx:id="chkEditStockEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="24.0" layoutY="20.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="147.0" text="Editar Existencia">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditStockMinMaxEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="24.0" layoutY="75.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Existencia máxima y mínima">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabCustomerEditPerm" text="Clientes">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateNewCustomerEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Crear Clientes">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditCustomerEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Cliente">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteCustomerEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Borrar Cliente">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditStoreCreditEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="149.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Credito de Tienda">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabReportEditPerm" text="Reportes">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                                         <children>
+                                                            <CheckBox fx:id="chkReviewCashRegisterAduitReportEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="239.0" text="Consultar Reporte de Venta">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkCreateCashInReportEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="59.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="297.0" text="Crear Reporte de Ingreso de Efectivo">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkCreateCashOutReportEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="104.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="297.0" text="Crear Reporte de Salida de Efectivo">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                                <Tab fx:id="tabUserEditPerm" text="Usuarios">
+                                                   <content>
+                                                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                                         <children>
+                                                            <CheckBox fx:id="chkCreateUserEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="23.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Crear Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkEditUserEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="68.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Editar Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                            <CheckBox fx:id="chkDeleteUserEditPerm" alignment="CENTER_RIGHT" contentDisplay="CENTER" layoutX="14.0" layoutY="113.0" mnemonicParsing="false" nodeOrientation="RIGHT_TO_LEFT" prefHeight="45.0" prefWidth="268.0" text="Borrar Usuario">
+                                                               <font>
+                                                                  <Font size="15.0" />
+                                                               </font>
+                                                               <opaqueInsets>
+                                                                  <Insets />
+                                                               </opaqueInsets>
+                                                            </CheckBox>
+                                                         </children>
+                                                      </AnchorPane>
+                                                   </content>
+                                                </Tab>
+                                             </tabs>
+                                          </TabPane>
+                                          <Group layoutX="290.0" layoutY="156.8000030517578">
+                                             <children>
+                                                <Label layoutY="0.1999969482421875" prefHeight="20.0" prefWidth="130.0" text="Nombre de usuario:" />
+                                                <TextField fx:id="textEditUserName" layoutX="158.79998779296875" />
+                                             </children>
+                                          </Group>
+                                          <Button fx:id="btnDeleteUserAccount" layoutX="556.0" layoutY="448.0" mnemonicParsing="false" onAction="#eventAction" prefHeight="41.0" prefWidth="156.0" styleClass="btn" stylesheets="@viewTemplate.css" text="Borrar Usuario" />
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </content>
+                  </Tab>
+               </tabs>
+            </TabPane>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="15.2" layoutY="48.0" prefHeight="541.0" prefWidth="255.0" stylesheets="@viewTemplate.css" AnchorPane.bottomAnchor="11.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="610.0" AnchorPane.topAnchor="48.0">
+         <children>
+            <TableView fx:id="tblUserAccount" layoutX="10.0" layoutY="44.0" onMouseClicked="#displaySelected" prefHeight="486.0" prefWidth="235.0" stylesheets="@viewTemplate.css" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="9.0" AnchorPane.topAnchor="44.0">
+               <columns>
+                  <TableColumn fx:id="colUserID" prefWidth="88.0" text="ID USUARIO" />
+                  <TableColumn fx:id="colUserName" prefWidth="145.0" text="USUARIO" />
+               </columns>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+            </TableView>
+            <TextField fx:id="txtFieldSearchUser" layoutX="74.0" layoutY="9.0" prefHeight="25.0" prefWidth="133.0" promptText="Buscar usuario" />
+            <Button layoutX="37.0" layoutY="8.0" mnemonicParsing="false" stylesheets="@viewTemplate.css" text="SOI" textFill="#fcfcfc">
+               <styleClass>
+                  <String fx:value="logout" />
+                  <String fx:value="shadow" />
+               </styleClass>
+            </Button>
+         </children>
+         <styleClass>
+            <String fx:value="white-bg" />
+            <String fx:value="radius" />
+            <String fx:value="radius" />
+            <String fx:value="shadow" />
+         </styleClass>
+      </AnchorPane>
+   </children>
+</AnchorPane>

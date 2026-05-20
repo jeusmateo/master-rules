@@ -1,0 +1,31 @@
+<hibernate-configuration>
+    <session-factory>
+        <!--
+        TODO: modificar la base de datos por la final final y ver si se cambia de tecnología
+        -->
+        <property name="hibernate.connection.driver_class">org.sqlite.JDBC</property>
+        <property name="hibernate.dialect">org.hibernate.community.dialect.SQLiteDialect</property>
+<!--        <property name="hibernate.connection.url">jdbc:sqlite::memory:</property>-->
+        <property name="hibernate.connection.url">jdbc:sqlite:CafeteriaMasterRulesDB.sqlite</property>
+<!--        Lo comenté para hacer pruebas con una BD nueva cada vez que se ejecute el programa-->
+<!--        TODO:CAMBIAR ESTO POR UPDATE-->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+<!---->
+<!--        <property name="show_sql">true</property>-->
+<!--        <property name="format_sql">true</property>-->
+<!--        <property name="hibernate.highlight_sql">true</property>-->
+        <!--       todo-->
+        <mapping class="com.mycompany.masterrules.Model.cafeteria.Product"/>
+        <mapping class="com.mycompany.masterrules.Model.cafeteria.Combo"/>
+
+        <mapping class="com.mycompany.masterrules.Model.users.UserAccount"/>
+
+        <mapping class="com.mycompany.masterrules.Model.customers.Customer"/>
+        <mapping class="com.mycompany.masterrules.Model.retailsystem.Debt"/>
+        <mapping class="com.mycompany.masterrules.Model.retailsystem.Bill"/>
+        <mapping class="com.mycompany.masterrules.Model.retailsystem.OrderItem"/>
+        <mapping class="com.mycompany.masterrules.Model.finance.CashFlow"/>
+
+        <mapping class="com.mycompany.masterrules.Model.finance.CashAuditReport"/>
+    </session-factory>
+</hibernate-configuration>

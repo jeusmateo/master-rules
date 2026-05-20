@@ -1,0 +1,220 @@
+=====================================
+Imprimiendo factura:
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+
+=====================================
+=====================================
+Imprimiendo factura:
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 2  Precio: 2
+
+=====================================
+=====================================
+Imprimiendo factura:
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+
+=====================================
+=====================================
+Imprimiendo factura :0
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+PAGADO CON EFECTIVO: 3
+CAMBIO: $51
+
+=====================================
+=====================================
+Imprimiendo factura :0
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 2  Precio: 2
+PAGADO CON EFECTIVO: 2
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :0
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+PAGADO CON EFECTIVO: 3
+CAMBIO: $2
+
+=====================================
+=====================================
+Imprimiendo factura :10
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 4  Precio: 4
+PAGADO CON EFECTIVO: 4
+CAMBIO: $2309
+
+=====================================
+=====================================
+Imprimiendo factura :11
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 4  Precio: 4
+PAGADO CON EFECTIVO: 4
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :12
+Nombre del empleado: admin
+Nombre del cliente: PublicoGeneral
+Productos:
+Nombre: 1   Cantidad: 1  Precio: 1
+PAGADO CON EFECTIVO: 1
+CAMBIO: $1
+
+=====================================
+=====================================
+Imprimiendo factura :13
+Nombre del empleado: admin
+Nombre del cliente: 3
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+PAGADO CON EFECTIVO: 3
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :14
+Nombre del empleado: Chepo
+Nombre del cliente: wd
+Productos:
+Nombre: Hamburguesa   Cantidad: 1  Precio: 200
+PAGADO CON EFECTIVO: 200
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :15
+Nombre del empleado: admin
+Nombre del cliente: dsd
+Productos:
+Nombre: Hamburguesa   Cantidad: 1  Precio: 200
+PAGADO CON EFECTIVO: 200
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :16
+Nombre del empleado: admin
+Nombre del cliente: Publico General
+Productos:
+Nombre: Hamburguesa   Cantidad: 3  Precio: 600
+PAGADO CON EFECTIVO: 600
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :17
+Nombre del empleado: admin
+Nombre del cliente: wd
+Productos:
+Nombre: Hamburguesa   Cantidad: 3  Precio: 600
+PAGADO CON EFECTIVO: 600
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :1
+Nombre del empleado: admin
+Nombre del cliente: Publico General
+Productos:
+Nombre: 4   Cantidad: 1  Precio: 2
+PAGADO CON EFECTIVO: 2
+CAMBIO: $10
+
+=====================================
+=====================================
+Imprimiendo factura :1
+Nombre del empleado: admin
+Nombre del cliente: a
+Productos:
+Nombre: 1   Cantidad: 2  Precio: 2
+PAGADO CON CRÉDITO DE LA TIENDA: 2
+USUARIO: a
+
+=====================================
+=====================================
+Imprimiendo factura :2
+Nombre del empleado: admin
+Nombre del cliente: a
+Productos:
+Nombre: 1   Cantidad: 1  Precio: 1
+PAGADO CON CRÉDITO DE LA TIENDA: 1
+USUARIO: a
+
+=====================================
+=====================================
+Imprimiendo factura :3
+Nombre del empleado: Chepo David
+Nombre del cliente: Publico General
+Productos:
+Nombre: 1   Cantidad: 12  Precio: 12
+PAGADO CON EFECTIVO: 12
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :4
+Nombre del empleado: admin
+Nombre del cliente: a
+Productos:
+Nombre: 1   Cantidad: 4  Precio: 4
+PAGADO CON EFECTIVO: 4
+CAMBIO: $108
+
+=====================================
+=====================================
+Imprimiendo factura :5
+Nombre del empleado: admin
+Nombre del cliente: a
+Productos:
+Nombre: 1   Cantidad: 3  Precio: 3
+PAGADO CON EFECTIVO: 3
+CAMBIO: $0
+
+=====================================
+=====================================
+Imprimiendo factura :0
+Nombre del empleado: admin
+Nombre del cliente: a
+Productos:
+Nombre: 1   Cantidad: 35  Precio: 35
+Nombre: 778   Cantidad: 3  Precio: 23661
+Nombre: 213   Cantidad: 1  Precio: 12131
+
+=====================================
+=====================================
+Imprimiendo factura :1
+Nombre del empleado: admin
+Nombre del cliente: C
+Productos:
+Nombre: asdadada   Cantidad: 7  Precio: 77
+
+=====================================
+=====================================
+Imprimiendo factura :2
+Nombre del empleado: admin
+Nombre del cliente: EVELYN GERALDINE NUÑEZ TREJO
+Productos:
+Nombre: Product 2   Cantidad: 3  Precio: 60
+
+=====================================
